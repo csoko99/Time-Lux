@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="Learn about TimeLux, a luxury watch brand founded in 1995. Discover our story, mission, and values as we curate prestigious watches like Rolex, Omega, and Cartier with excellence, elegance, and trust. Meet our expert team committed to timeless craftsmanship and personalized experiences.">
+		<title>TimeLux - About Us</title>
+		<link rel="stylesheet" href="css/footer.css">
+		<link rel="stylesheet" href="css/navbar.css">
+		<link rel="stylesheet" href="/css/about_page.css">
+		<script type="module" src="js/sidebar.js"></script>
+	</head>
+	<body>
+		<!-- Header -->
+		<nav>
+			<ul class="sidebar">
+				<li onclick=hideSidebar()><a href="#" ><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26" ><path d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z"/></svg></a></li>
+				<li><a href="index.html"><span class="hover_underline">Home</span></a></li>
+				<li><a href="shop_cover.html"><span class="hover_underline">Shop</span></a></li>
+				<li><a href="about.html"><span class="hover_underline">About</span></a></li>
+				<li><a href="contact.html"><span class="hover_underline">Contact</span></a></li>
+				<li><a href="cart.html"><span class="hover_underline">Cart</span></a></li>
+			</ul>
+			<ul>
+				<li class="hideOnMobile">Time Lux</li>
+				<li class="hideOnMobile"><a href="index.html"><span class="hover_underline">Home</span></a></li>
+				<li class="hideOnMobile"><a href="shop_cover.html"><span class="hover_underline">Shop</span></a></li>
+				<li class="hideOnMobile"><a href="about.html"><span class="hover_underline">About</span></a></li>
+				<li class="hideOnMobile"><a href="contact.html"><span class="hover_underline">Contact</span></a></li>
+				<li class="hideOnMobile"><a href="cart.html"><span style="width: 40%;" class="hover_underline"><img style="width: 70%;" src="https://img.icons8.com/?size=100&id=85080&format=png&color=000000" alt="cart"> <span id="cart_count"></span></span></a></li>
+				<li class="menu-button" onclick=showSidebar()><a href="#" id="hamburger"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z"/></svg></a></li>
+			</ul>
+    	</nav>
+		<div id="main">
+			<!-- Hero About -->
+			<section class="about_hero">
+				<img class="fade_up" id="logo_img" src="pictures/time_lux.png" alt="Time Lux logo">
+				<div class="hero_text">
+					<h2 class="fade_up">About Time Lux</h2>
+					<p class="fade_up">Where timeless craftsmanship meets modern elegance.</p>
+				</div>
+			</section>
+			<!-- Story Section -->
+			<section class="about_story">
+				<h2 class="fade_up">Our Story</h2>
+				<blockquote class="fade_up"> Founded in 1995, TimeLux was built on a simple yet powerful belief: that a luxury watch is more than a timepiece—it’s a reflection of who you are. From our humble beginnings in a small boutique, we have grown into a globally recognized brand known for curating the world’s most prestigious watch collections. </blockquote>
+				<blockquote class="fade_up"> Each piece we offer is selected with the highest standard of craftsmanship, combining Swiss precision, timeless design, and innovative spirit. Whether you’re seeking a heritage Rolex, a bold Omega, or a refined Cartier, TimeLux ensures you discover a watch that will become part of your story. </blockquote>
+				<hr class="fade_up">
+			</section>
+			<!-- Mission Section -->
+			<section class="about_mission side_by_side">
+				<div class="text">
+					<h2 class="fade_up">Our Mission</h2>
+					<p class="fade_up"> At TimeLux, our mission is to bring timeless beauty and unparalleled craftsmanship to those who appreciate life’s finer moments. Every client journey is personal, tailored, and memorable. We believe that a timepiece is more than an accessory – it is a reflection of identity, taste, and legacy. That is why we collaborate only with the world’s most prestigious watchmakers, ensuring authenticity, precision, and enduring value in every piece. Our commitment goes beyond luxury products: we strive to create meaningful experiences, foster trust, and build lasting relationships with those who share our passion for excellence. </p>
+				</div>
+				<div>
+					<img class="fade_up" src="https://i.pinimg.com/1200x/ac/dd/41/acdd41ee189d0651ffa8c7e671b9361c.jpg" alt="Skilled watchmaker crafting a luxury timepiece, symbolizing precision and craftsmanship">
+				</div>
+			</section>
+			<!-- Values Section -->
+			<section class="about_values">
+				<hr class="fade_up">
+				<h2 class="fade_up">Our Values</h2>
+				<div class="values_grid">
+					<div class="value_card">
+						<img class="fade_up" src="https://i.pinimg.com/1200x/5d/78/86/5d78869d88b6b723c090f30c4cf0fba8.jpg" alt="Luxury watch symbolizing excellence and uncompromising quality">
+						<h3 class="fade_up">Excellence</h3>
+						<p class="fade_up">We partner with only the world’s most prestigious brands to ensure uncompromising quality.</p>
+					</div>
+					<div class="value_card">
+						<img class="fade_up" src="https://i.pinimg.com/736x/bc/98/2b/bc982b2546dfec1b67ace064342ae900.jpg" alt="Elegant wristwatch representing sophistication and refined taste">
+						<h3 class="fade_up">Elegance</h3>
+						<p class="fade_up">Every watch is a statement of sophistication and refined taste.</p>
+					</div>
+					<div class="value_card">
+						<img class="fade_up" src="https://i.pinimg.com/736x/8d/9e/74/8d9e74ec8772ca7ce50664a2a5937c34.jpg" alt="Luxury timepiece symbolizing trust, authenticity and certified quality">
+						<h3 class="fade_up">Trust</h3>
+						<p class="fade_up">Our clients trust us to provide authentic, certified timepieces and professional service.</p>
+					</div>
+				</div>
+			</section>
+			<!-- Team Section -->
+			<section class="about_team">
+				<hr class="fade_up">
+				<h2 class="fade_up">Meet Our Team</h2>
+				<div class="team_grid">
+					<div class="team_member">
+						<img class="fade_up" src="pictures/ceo.jpg" alt="Alexander Grant, Founder and CEO of TimeLux">
+						<h3 class="fade_up">Alexander Grant</h3>
+						<p class="fade_up">Founder & CEO</p>
+					</div>
+					<div class="team_member">
+						<img class="fade_up" src="pictures/creative_director.jpg" alt="Elena Carter, Creative Director at TimeLux">
+						<h3 class="fade_up">Elena Carter</h3>
+						<p class="fade_up">Creative Director</p>
+					</div>
+					<div class="team_member">
+						<img class="fade_up" src="pictures/watch_expert.jpg" alt="James Rodriguez, Watch Expert at TimeLux">
+						<h3 class="fade_up">James Rodriguez</h3>
+						<p class="fade_up">Watch Expert</p>
+					</div>
+				</div>
+			</section>
+		</div>
+		<!-- Footer -->
+		<footer>
+			<p>© 2025 TimeLux. All Rights Reserved.</p>
+			<br>
+			<p>Made by Lajos Laczkó</p>
+			<br>
+			<p>
+				<a href="#">
+					<img class="icons" src="https://img.icons8.com/?size=100&id=32292&format=png&color=000000" alt="TimeLux Instagram">
+				</a>
+				<a href="#">
+					<img class="icons" src="https://img.icons8.com/?size=100&id=118468&format=png&color=000000" alt="TimeLux Facebook">
+				</a>
+				<a href="#">
+					<img class="icons" src="https://img.icons8.com/?size=100&id=447&format=png&color=000000" alt="TimeLux LinkedIn">
+				</a>
+				<a href="#">
+					<img class="icons" src="https://img.icons8.com/?size=100&id=6Fsj3rv2DCmG&format=png&color=000000" alt="TimeLux X">
+				</a>
+			</p>
+		</footer>
+		<script src="js/scroll.js"></script>
+	</body>
+</html>

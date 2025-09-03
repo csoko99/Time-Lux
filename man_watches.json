@@ -1,0 +1,95 @@
+{
+    "watches": [
+      {
+        "id": 1,
+        "brand": "Rolex",
+        "model": "Submariner Date",
+        "price": 12500,
+        "currency": "USD",
+        "description": "A classic diving watch with unmatched durability and timeless style.",
+        "image": "https://media.rolex.com/image/upload/q_auto:eco/f_auto/t_v7-majesty/c_limit,w_1920/v1/catalogue/2025/upright-c/m126610ln-0001.jpg"
+      },
+      {
+        "id": 2,
+        "brand": "Omega",
+        "model": "Seamaster Diver 300M",
+        "price": 6200,
+        "currency": "USD",
+        "description": "Swiss-made luxury diver’s watch, blending elegance and precision.",
+        "image": "https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-diver-300m-co-axial-master-chronometer-42-mm-21030422003001-5c4934.png?w=1100"
+      },
+      {
+        "id": 3,
+        "brand": "TAG Heuer",
+        "model": "Carrera Calibre Heuer 02",
+        "price": 5800,
+        "currency": "USD",
+        "description": "Inspired by motor racing, this chronograph is bold and functional.",
+        "image": "https://www.idozona.hu/img/12012/CBN2A1A-BA0643/600x600,r/CBN2A1A-BA0643.webp?time=1722076443"
+      },
+      {
+        "id": 4,
+        "brand": "Audemars Piguet",
+        "model": "Royal Oak",
+        "price": 32000,
+        "currency": "USD",
+        "description": "An icon of luxury sports watches, with its signature octagonal bezel.",
+        "image": "https://img.chrono24.com/images/uhren/27853408-sa5qfrzeflritqfaf8ja4vis-ExtraLarge.jpg"
+      },
+      {
+        "id": 5,
+        "brand": "Patek Philippe",
+        "model": "Nautilus 5711",
+        "price": 45000,
+        "currency": "USD",
+        "description": "A rare and highly desirable watch, admired for its elegance and craftsmanship.",
+        "image": "https://img.chrono24.com/images/uhren/19810338-yl6o1sj66r3ht59crk6kiwzx-ExtraLarge.jpg"
+      },
+      {
+        "id": 6,
+        "brand": "Breitling",
+        "model": "Navitimer B01",
+        "price": 7600,
+        "currency": "USD",
+        "description": "An aviation-inspired chronograph with technical sophistication.",
+        "image": "https://www.breitling.com/api/image-proxy/www-breitling.eu.saleor.cloud/media/thumbnails/products/ab0137211b1p1-soldier_62f5555a_thumbnail_1024.webp?imwidth=1920&format=auto"
+      },
+      {
+        "id": 7,
+        "brand": "Cartier",
+        "model": "Santos de Cartier",
+        "price": 8700,
+        "currency": "USD",
+        "description": "A legendary square-cased timepiece with refined design and history.",
+        "image": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dwf7cac963/images/large/5f00dc8d8a155d4d87be155fdef5eb39.png?sw=750&sh=750&sm=fit&sfrm=png"
+      },
+      {
+        "id": 8,
+        "brand": "IWC",
+        "model": "Portugieser Chronograph",
+        "price": 7200,
+        "currency": "USD",
+        "description": "A timeless chronograph with clean lines and precise Swiss engineering.",
+        "image": "https://img.iwc.com/product-card-3/8328d942f41efa95b37755a966ebfcf291128017.jpg"
+      },
+      {
+        "id": 9,
+        "brand": "Hublot",
+        "model": "Big Bang Unico",
+        "price": 19000,
+        "currency": "USD",
+        "description": "Bold design with innovative materials, perfect for modern watch enthusiasts.",
+        "image": "https://www.hublot.com/sites/default/files/styles/watch_item_desktop_2x/public/2021-05/Big-Bang-unico-black-magic-44-mm-soldier-shot.png?itok=BRmU0Tlj"
+      },
+      {
+        "id": 10,
+        "brand": "Vacheron Constantin",
+        "model": "Overseas Dual Time",
+        "price": 27000,
+        "currency": "USD",
+        "description": "An elegant traveler’s watch, combining functionality and luxury craftsmanship.",
+        "image": "https://img.chrono24.com/images/uhren/42299622-sqrs4yjn54lho25z1wdbg2dq-ExtraLarge.jpg"
+      }
+    ]
+  }
+  

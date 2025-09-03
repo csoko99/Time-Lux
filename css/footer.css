@@ -1,0 +1,28 @@
+footer {
+  height: 15vh;
+  background-color: #c5a572;
+  color: #ffffff;
+  text-align: center;
+  padding: 8vh;
+  display: block;
+}
+
+footer a {
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+footer a:hover {
+  opacity: 0.2; 
+}
+
+.icons {
+  width: 3%;
+}
+
+@media (max-width: 800px) {
+  .icons {
+    width: 10%;
+  }
+}
+  

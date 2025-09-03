@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="View and manage your TimeLux shopping cart. Review your selected luxury watches and proceed securely to checkout.">
+		<title>Your Cart - Time Lux</title>
+		<link rel="stylesheet" href="css/footer.css">
+		<link rel="stylesheet" href="css/cart.css">
+		<link rel="stylesheet" href="css/navbar.css">
+		<script type="module" src="js/sidebar.js"></script>
+	</head>
+	<body>
+		<!-- Header -->
+		<nav>
+			<ul class="sidebar">
+				<li onclick=hideSidebar()><a href="#" ><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26" ><path d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z"/></svg></a></li>
+				<li><a href="index.html"><span class="hover_underline">Home</span></a></li>
+				<li><a href="shop_cover.html"><span class="hover_underline">Shop</span></a></li>
+				<li><a href="about.html"><span class="hover_underline">About</span></a></li>
+				<li><a href="contact.html"><span class="hover_underline">Contact</span></a></li>
+				<li><a href="cart.html"><span class="hover_underline">Cart</span></a></li>
+			</ul>
+			<ul>
+				<li class="hideOnMobile">Time Lux</li>
+				<li class="hideOnMobile"><a href="index.html"><span class="hover_underline">Home</span></a></li>
+				<li class="hideOnMobile"><a href="shop_cover.html"><span class="hover_underline">Shop</span></a></li>
+				<li class="hideOnMobile"><a href="about.html"><span class="hover_underline">About</span></a></li>
+				<li class="hideOnMobile"><a href="contact.html"><span class="hover_underline">Contact</span></a></li>
+				<li class="hideOnMobile"><a href="cart.html"><span style="width: 40%;" class="hover_underline"><img style="width: 70%;" src="https://img.icons8.com/?size=100&id=85080&format=png&color=000000" alt="cart"> <span id="cart_count"></span></span></a></li>
+				<li class="menu-button" onclick=showSidebar()><a href="#" id="hamburger"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z"/></svg></a></li>
+			</ul>
+    </nav>
+		<!-- Cart -->
+		<main>
+			<h2>Your Cart</h2>
+			<div id="cart_items"></div>
+			<div id="cart_summary">
+				<p>Total: <span id="cart_total">0</span>
+				</p>
+				<button id="checkout_btn">Checkout</button>
+			</div>
+		</main>
+		<!-- Footer -->
+		<footer>
+			<p>© 2025 TimeLux. All Rights Reserved.</p>
+			<br>
+			<p>Made by Lajos Laczkó</p>
+			<br>
+			<p>
+				<a href="#">
+					<img class="icons" src="https://img.icons8.com/?size=100&id=32292&format=png&color=000000" alt="TimeLux Instagram">
+				</a>
+				<a href="#">
+					<img class="icons" src="https://img.icons8.com/?size=100&id=118468&format=png&color=000000" alt="TimeLux Facebook">
+				</a>
+				<a href="#">
+					<img class="icons" src="https://img.icons8.com/?size=100&id=447&format=png&color=000000" alt="TimeLux LinkedIn">
+				</a>
+				<a href="#">
+					<img class="icons" src="https://img.icons8.com/?size=100&id=6Fsj3rv2DCmG&format=png&color=000000" alt="TimeLux X">
+				</a>
+			</p>
+		</footer>
+		<script type="module" src="js/cart_page.js"></script>
+	</body>
+</html>

@@ -1,0 +1,95 @@
+{
+    "watches": [
+      {
+        "id": 1,
+        "brand": "Rolex",
+        "model": "Lady-Datejust",
+        "price": 9800,
+        "currency": "USD",
+        "description": "An elegant and timeless classic, designed specifically for women.",
+        "image": "https://media.rolex.com/image/upload/q_auto:eco/f_auto/t_v7-majesty/c_limit,w_1920/v1/catalogue/2025/upright-c/m279173-0013.jpg"
+      },
+      {
+        "id": 2,
+        "brand": "Omega",
+        "model": "Constellation Manhattan",
+        "price": 7200,
+        "currency": "USD",
+        "description": "Sophisticated design with diamond accents and iconic claws.",
+        "image": "https://www.quera.es/media/webp_image/catalog/product/cache/5daf542baadf58b9746fc06ac4bf60aa/1/3/13120286002001_q.webp"
+      },
+      {
+        "id": 3,
+        "brand": "Cartier",
+        "model": "Ballon Bleu de Cartier",
+        "price": 10500,
+        "currency": "USD",
+        "description": "A feminine masterpiece with a distinctive rounded case.",
+        "image": "https://www.watchdeluxe.hu/runtime/cache/full/w1242-tpadding12-8-03dbc8cffd2f9367f47a08600d765f8c.png"
+      },
+      {
+        "id": 4,
+        "brand": "Chanel",
+        "model": "J12 White Ceramic",
+        "price": 8900,
+        "currency": "USD",
+        "description": "A modern icon, crafted in high-tech white ceramic with chic design.",
+        "image": "https://www.chanel.com/images/t_zoomwatches/f_auto/j12-watch-33-mm-white-silver-white-ceramic-steel-diamond-packshot-default-h5703-8830994645022.jpg"
+      },
+      {
+        "id": 5,
+        "brand": "Patek Philippe",
+        "model": "Twenty~4",
+        "price": 28000,
+        "currency": "USD",
+        "description": "Designed for the modern, active woman, combining elegance and functionality.",
+        "image": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202529-51891"
+      },
+      {
+        "id": 6,
+        "brand": "Audemars Piguet",
+        "model": "Royal Oak Selfwinding",
+        "price": 23000,
+        "currency": "USD",
+        "description": "A refined version of the iconic Royal Oak, created for women.",
+        "image": "https://img.chrono24.com/images/uhren/42299394-4s029okfk6a2ek1vj58oy51p-ExtraLarge.jpg"
+      },
+      {
+        "id": 7,
+        "brand": "Longines",
+        "model": "DolceVita",
+        "price": 3200,
+        "currency": "USD",
+        "description": "Inspired by Italian lifestyle, offering elegance in a rectangular case.",
+        "image": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-dolcevita-l5-255-4-75-6-1733406564-thumbnail.png?w=2560"
+      },
+      {
+        "id": 8,
+        "brand": "IWC",
+        "model": "Portofino Automatic 34",
+        "price": 5600,
+        "currency": "USD",
+        "description": "A graceful watch with diamond-set dial, designed for everyday luxury.",
+        "image": "https://www.watchdeluxe.hu/runtime/cache/full/dfawmak9ckoxslpafrhewg-png-transform-global-image-940-2x-51ef509de32d4588418c809523bea8a5.png"
+      },
+      {
+        "id": 9,
+        "brand": "Hermès",
+        "model": "Cape Cod",
+        "price": 4100,
+        "currency": "USD",
+        "description": "A stylish and creative watch with unique square-in-rectangle design.",
+        "image": "https://www.quera.es/media/webp_image/catalog/product/cache/5daf542baadf58b9746fc06ac4bf60aa/w/0/w057384ww00-q.webp"
+      },
+      {
+        "id": 10,
+        "brand": "Bulgari",
+        "model": "Serpenti Tubogas",
+        "price": 15000,
+        "currency": "USD",
+        "description": "A glamorous jewelry-watch that coils elegantly around the wrist.",
+        "image": "https://media2.bulgari.com/f_auto,q_auto,c_pad,h_520,w_520/production/dw6f58f93b/images/images/1234481.png"
+      }
+    ]
+  }
+  
